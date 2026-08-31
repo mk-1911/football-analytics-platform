@@ -1,0 +1,389 @@
+name,avg_home_goals,avg_away_goals,home_away_diff
+Tom Tomsk,0.0,8.0,8.0
+Delfino Pescara 1936,9.0,1.5,7.5
+Burntisland Shipyard Fc,1.0,8.0,7.0
+Cesena Fc,5.5,1.0,4.5
+Vendsyssel Ff,0.0,2.78,2.78
+Middlesbrough Fc,0.43,3.1,2.67
+Málaga Cf,0.75,3.29,2.54
+Ska Khabarovsk,3.67,1.17,2.5
+Palermo Fc,3.0,0.5,2.5
+Anzhi Makhachkala ( -2022),2.5,0.0,2.5
+Esbjerg Fb,1.67,3.8,2.13
+Bonnyrigg Rose Fc,3.5,1.44,2.06
+Volyn Lutsk,2.5,4.5,2.0
+Roda Jc Kerkrade,3.33,1.33,2.0
+Cf Os Belenenses,3.0,1.0,2.0
+Hannover 96,1.2,3.0,1.8
+Boldklubben Af 1893,2.2,4.0,1.8
+Hull City,1.71,3.5,1.79
+Hobro Ik,1.33,3.13,1.79
+Queens Park Rangers,2.83,1.25,1.58
+Panthrakikos Komotini,3.5,2.0,1.5
+Córdoba Cf,0.5,2.0,1.5
+Skive Ik,1.8,3.25,1.45
+Iraklis Thessaloniki,4.0,2.6,1.4
+Swansea City,2.11,0.75,1.36
+Spal,3.0,1.67,1.33
+Sc Paderborn 07,2.67,4.0,1.33
+Fk Karpaty Lviv,1.88,0.62,1.26
+Partick Thistle Fc,2.25,3.5,1.25
+Kolding If,3.13,4.17,1.04
+Cardiff City,2.8,1.78,1.02
+Real Zaragoza,2.67,1.67,1.0
+Huddersfield Town,2.0,1.0,1.0
+Fc Penafiel,2.0,1.0,1.0
+Brescia Calcio,3.0,2.0,1.0
+Ao Xanthi,1.0,2.0,1.0
+Ao Fk Zenit Sankt-Peterburg,2.65,1.72,0.93
+1.Fc Nuremberg,2.4,3.33,0.93
+Nooit Opgeven Altijd Doorzetten Aangenaam Door Vermaak En Nuttig Door Ontspanning Combinatie Breda,1.63,0.74,0.89
+Aberdeen Football Club,1.83,0.94,0.89
+Fc Orenburg,1.87,1.05,0.82
+Manchester City Football Club,2.8,2.04,0.76
+Fc Ingolstadt 04,0.75,0.0,0.75
+Deportivo De La Coruña,1.0,1.75,0.75
+Akron Togliatti,2.05,1.3,0.75
+Kilmarnock Football Club,1.53,0.79,0.74
+Sd Eibar,0.62,1.34,0.73
+Go Ahead Eagles,1.89,1.16,0.73
+Fatih Karagümrük,1.91,1.18,0.72
+Hvidovre If,1.29,2.0,0.71
+Alanyaspor,1.81,1.1,0.71
+Lyngby Boldklubben Af 1921,0.93,1.64,0.7
+Athens Kallithea Football Club,1.17,1.86,0.7
+Associazione Sportiva Roma,1.98,1.29,0.7
+Sv Darmstadt 98,0.94,1.63,0.69
+Fußball-Club St. Pauli Von 1910,1.06,1.75,0.69
+Uc Sampdoria,1.62,0.94,0.68
+Koninklijke Atletiek Associatie Gent,1.99,1.31,0.68
+Heracles Almelo,1.61,0.93,0.68
+Samsunspor,1.64,0.97,0.67
+Reading Fc,2.67,2.0,0.67
+Fk Spartak Moskva,2.04,1.37,0.67
+Fc Dordrecht,0.67,1.33,0.67
+Cd Feirense,2.0,1.33,0.67
+Afc Ajax Amsterdam,2.76,2.1,0.66
+Borussia Dortmund,2.45,1.8,0.65
+Calcio Como,1.75,1.11,0.64
+Desna Chernigiv,1.63,1.0,0.63
+Koninklijke Voetbal Club Westerlo,1.94,1.32,0.62
+Ipswich Town Football Club,1.26,1.88,0.62
+Club Football Estrela Da Amadora,1.23,0.61,0.62
+Stade Rennais Football Club,1.99,1.38,0.61
+Royal Antwerp Football Club,1.98,1.36,0.61
+Girona Fútbol Club S. A. D.,2.02,1.41,0.6
+Spvgg Greuther Fürth,0.88,1.46,0.58
+Enisey Krasnoyarsk,1.8,1.22,0.58
+Yellow-Red Koninklijke Voetbalclub Mechelen,1.81,1.24,0.57
+Eindhovense Voetbalvereniging Philips Sport Vereniging,2.8,2.23,0.57
+Adana Demirspor Kulübü,1.86,1.3,0.56
+Trabzonspor Kulübü,1.91,1.36,0.55
+Hamburger Sv,3.0,3.55,0.55
+Vitória Sport Clube,1.66,1.13,0.52
+Heart Of Midlothian Football Club,1.77,1.26,0.51
+Eyüp Spor Kulübü,1.71,1.2,0.51
+Clube Desportivo Nacional,1.34,0.83,0.51
+Antalyaspor,1.46,0.96,0.51
+Hatayspor Futbol Kulübü,1.42,0.92,0.5
+Genoa Cricket And Football Club,1.35,0.86,0.5
+Genclerbirligi Ankara,1.35,0.85,0.5
+Club Deportivo Leganés S.A.D.,1.11,1.62,0.5
+Associazione Calcio Fiorentina,1.91,1.42,0.5
+Arsenal Football Club,2.24,1.74,0.5
+Olympiakos Syndesmos Filathlon Peiraios,2.1,1.6,0.49
+Fc Sochi,1.9,1.41,0.49
+Cagliari Calcio,1.32,0.83,0.49
+Aalborg Boldspilklub,1.18,1.68,0.49
+Sport-Club Freiburg,1.83,1.36,0.48
+Moreirense Futebol Clube,1.38,0.9,0.48
+Futebol Clube Do Porto,2.22,1.74,0.48
+Fc Crotone,1.57,1.1,0.48
+Chelsea Football Club,2.06,1.58,0.48
+Us Salernitana 1919,1.3,0.84,0.47
+Fc Paços De Ferreira,1.2,0.72,0.47
+Fc Bayern München,3.0,2.53,0.47
+Dijon Fco,0.42,0.89,0.47
+Aston Villa Football Club,1.81,1.35,0.46
+Sport Lisboa E Benfica,2.46,2.01,0.45
+Sd Huesca,0.77,1.22,0.45
+Real Madrid Club De Fútbol,2.38,1.93,0.45
+Koninklijke Racing Club Genk,2.11,1.66,0.45
+Everton Football Club,1.42,0.97,0.45
+Metalist 1925 Kharkiv,1.24,0.8,0.44
+Kieler Sportvereinigung Holstein Von 1900,2.35,1.91,0.44
+Turn- Und Sportgemeinschaft 1899 Hoffenheim Fußball-Spielbetriebs,1.94,1.51,0.43
+Royal Sporting Club Anderlecht,1.93,1.49,0.43
+Olympique De Marseille,1.86,1.44,0.43
+Aris Thessalonikis,1.56,1.12,0.43
+İstanbul Başakşehir Futbol Kulübü,1.69,1.27,0.42
+Pfk Krylya Sovetov Samara,1.65,1.23,0.42
+Panthessalonikios Athlitikos Omilos Konstantinoupoliton,2.15,1.74,0.42
+Athletic Club Bilbao,1.68,1.26,0.42
+Alkmaar Zaanstreek,2.19,1.78,0.42
+Yeni Malatyaspor,1.18,0.77,0.41
+Fk Ufa,1.46,1.05,0.41
+Fc Oleksandriya,1.6,1.19,0.41
+Cercle Brugge Koninklijke Sportvereniging,1.56,1.15,0.41
+Bologna Football Club 1909,1.6,1.19,0.41
+Beşiktaş Jimnastik Kulübü,1.93,1.52,0.41
+Bayer 04 Leverkusen Fußball,2.36,1.95,0.41
+Società Sportiva Lazio S.P.A.,1.76,1.36,0.4
+Rio Ave Futebol Clube,1.33,0.93,0.4
+Rangers Football Club,2.28,1.88,0.4
+Göztepe Sportif Yatırımlar A.Ş.,1.57,1.17,0.4
+Fodbold Club Nordsjælland,2.05,1.65,0.4
+Erzurumspor Fk,0.9,1.3,0.4
+Clube Desportivo Santa Clara,1.32,0.92,0.4
+Verein Für Leibesübungen Bochum 1848 Fußballgemeinschaft,1.45,1.05,0.39
+Venezia Football Club,1.29,0.9,0.39
+Kv Oostende,1.37,0.98,0.39
+Gaziantep Futbol Kulübü A.Ş.,1.44,1.06,0.39
+Football Club Twente,1.93,1.54,0.39
+Club Atlético De Madrid S.A.D.,1.97,1.58,0.39
+1. Fußballclub Union Berlin,1.49,1.1,0.39
+West Ham United Football Club,1.68,1.3,0.38
+The Celtic Football Club,2.58,2.2,0.38
+Nottingham Forest Football Club,1.63,1.25,0.38
+Avs - Futebol Sad,1.12,0.73,0.38
+Athlitiki Enosi Konstantinoupoleos,1.93,1.55,0.38
+Association Sportive De Monaco Football Club,2.03,1.65,0.38
+Vorskla Poltava,1.44,1.07,0.37
+Ross County Football Club,1.17,0.81,0.37
+Racing Club De Lens,1.65,1.28,0.37
+Olimpik Donetsk,1.31,0.94,0.37
+Metalist Kharkiv,1.0,1.37,0.37
+Galatasaray Spor Kulübü,2.2,1.83,0.37
+Fk Nizhny Novgorod,1.31,0.94,0.37
+Dundee Football Club,1.48,1.11,0.37
+B Sad,0.91,0.54,0.37
+Ado Den Haag,1.41,1.04,0.37
+Verein Für Bewegungsspiele Stuttgart 1893,1.92,1.55,0.36
+Stoke City,2.5,2.14,0.36
+Rooms Katholieke Combinatie Waalwijk,1.45,1.09,0.36
+Kayserispor Kulübü,1.41,1.06,0.36
+Panserraikos Serres,1.41,1.06,0.35
+Odense Boldklub,1.25,1.6,0.35
+Giresunspor,1.3,0.95,0.35
+Fc Lorient,1.39,1.04,0.35
+Dinamo Makhachkala,1.65,1.3,0.35
+Ae Kifisias,1.29,1.64,0.35
+Eintracht Frankfurt Fußball Ag,1.9,1.56,0.34
+Verein Für Leibesübungen Wolfsburg,1.7,1.37,0.33
+Tottenham Hotspur Football Club,2.07,1.74,0.33
+Sportclub Heerenveen,1.52,1.19,0.33
+Lille Olympique Sporting Club,1.74,1.4,0.33
+Fc Verbroedering Denderhoutem Denderleeuw Eendracht Hekelgem,0.93,1.27,0.33
+As Cittadella,1.67,1.33,0.33
+Torpedo Moscow,0.91,1.23,0.32
+Stade Brestois 29,1.51,1.18,0.32
+Fk Rostov,1.74,1.41,0.32
+Fk Mariupol,1.04,1.36,0.32
+Luton Town,1.59,1.29,0.31
+Kasımpaşa Spor Kulübü,1.66,1.34,0.31
+Football Club Internazionale Milano S.P.A.,2.16,1.86,0.31
+Associazione Calcio Monza,1.34,1.03,0.31
+Verona Hellas Football Club,1.34,1.04,0.3
+Sønderjyske Fodbold,1.27,1.57,0.3
+Manchester United Football Club,2.0,1.7,0.3
+Gd Chaves,1.16,0.86,0.3
+Rfc Seraing,0.71,1.0,0.29
+Randers Fodbold Club,1.38,1.67,0.29
+Pfk Cska Moskva,1.91,1.63,0.29
+Fk Obolon Kyiv,0.55,0.84,0.29
+Ae Larisa,0.9,1.19,0.29
+Villarreal Club De Fútbol S.A.D.,2.05,1.78,0.28
+Pas Lamia 1964,0.93,0.65,0.28
+Olympique Lyonnais,1.96,1.68,0.28
+Nijmegen Eendracht Combinatie,1.74,1.46,0.28
+Newcastle United Football Club,1.79,1.51,0.28
+Feyenoord Rotterdam,2.35,2.07,0.28
+Casa Pia Atlético Clube,0.96,1.25,0.28
+Sporting Clube De Portugal,2.33,2.06,0.27
+Società Sportiva Calcio Napoli,2.03,1.76,0.27
+Rfk Akhmat Grozny,1.47,1.19,0.27
+Pas Giannina,1.0,1.27,0.27
+Koninklijke Beerschot Voetbalclub Antwerpen,1.33,1.06,0.27
+Juventus Football Club,1.76,1.49,0.27
+Sheffield United,1.04,0.78,0.26
+Motherwell Football Club,1.43,1.17,0.26
+Fortuna Sittardia Combinatie,1.38,1.12,0.26
+Bodrumspor Spor Faaliyetleri Anonim Şirketi,0.93,0.67,0.26
+Watford Fc,1.17,0.92,0.25
+Udinese Calcio,1.4,1.15,0.25
+Ud Almería,1.55,1.3,0.25
+Koninklijke Sint-Truidense Voetbalvereniging,1.33,1.09,0.25
+Levante Ud,1.41,1.65,0.24
+Leeds United,1.3,1.55,0.24
+Fc Emmen,1.24,1.0,0.24
+Club Brugge Koninklijke Voetbalvereniging,2.04,1.79,0.24
+Sporting Clube De Braga,1.87,1.64,0.23
+Hibernian Football Club,1.52,1.3,0.23
+Fulham Football Club,1.36,1.59,0.23
+Çaykur Rizespor Kulübü,1.36,1.14,0.22
+Sporting Gijón,1.33,1.56,0.22
+Rasenballsport Leipzig,2.1,1.88,0.22
+Omilos Filathlon Irakliou Fc,1.24,1.03,0.22
+Fk Krasnodar,1.85,1.63,0.22
+Fk Kolos Kovalivka,0.85,1.07,0.22
+Fc Minaj,0.91,0.68,0.22
+Dundee United Football Club,1.18,0.96,0.22
+Crystal Palace Football Club,1.41,1.19,0.22
+Baltika Kaliningrad,1.54,1.76,0.22
+Atalanta Bergamasca Calcio S.P.A.,2.03,1.82,0.22
+Aarhus Gymnastik Forening,1.62,1.4,0.22
+Nîmes Olympique,1.16,0.95,0.21
+Fk Kryvbas Kryvyi Rig,1.36,1.15,0.21
+Fenerbahçe Spor Kulübü,2.28,2.07,0.21
+Nk Veres Rivne,1.28,1.07,0.2
+Kas Eupen,1.2,1.0,0.2
+Fc Volendam,1.25,1.05,0.2
+Fc Helsingör,2.5,2.7,0.2
+Denizlispor,0.85,1.05,0.2
+De Graafschap Doetinchem,2.0,2.2,0.2
+Association Sportive De Saint-Étienne Loire,1.18,0.98,0.2
+A.G.S Asteras Tripolis,1.17,0.97,0.2
+Vejle Boldklub,1.22,1.41,0.19
+Us Cremonese,1.42,1.23,0.19
+Silkeborg Idrætsforening,1.63,1.82,0.19
+Sc Dnipro-1,1.75,1.55,0.19
+Real Valladolid Club De Fútbol S.A.D.,0.95,1.14,0.19
+Liverpool Football Club,2.32,2.13,0.19
+Royal Standard Club De Liège,1.31,1.13,0.18
+Reial Club Deportiu Espanyol De Barcelona S.A.D.,1.35,1.17,0.18
+Football Club Utrecht,1.57,1.76,0.18
+Fk Polissya Zhytomyr,1.52,1.33,0.18
+Brentford Football Club,1.59,1.41,0.18
+Aps Atromitos Athinon,1.2,1.01,0.18
+Apollon Smyrnis,0.75,0.57,0.18
+Ümraniyespor,1.22,1.39,0.17
+Wigan Athletic,1.43,1.6,0.17
+Valencia Club De Fútbol S. A. D.,1.39,1.22,0.17
+Sunderland Afc,1.17,1.0,0.17
+Sevilla Fútbol Club S.A.D.,1.5,1.32,0.17
+Racing Club De Strasbourg Alsace,1.47,1.3,0.17
+Paris Saint-Germain Football Club,2.39,2.22,0.17
+Gil Vicente Futebol Clube,1.22,1.06,0.17
+Brøndby Idrætsforening,1.81,1.64,0.17
+Arminia Bielefeld,1.2,1.03,0.17
+West Bromwich Albion,1.04,1.2,0.16
+Oud-Heverlee Leuven,1.43,1.27,0.16
+Olympique Gymnaste Club Nice Côte D'Azur,1.43,1.27,0.16
+Le Havre Athletic Club,0.97,1.13,0.16
+Hertha Bsc,1.52,1.36,0.16
+Football Club De Nantes,1.21,1.05,0.16
+Fc Girondins Bordeaux,1.16,1.32,0.16
+Estac Troyes,1.0,1.16,0.16
+Ac Ajaccio,0.53,0.68,0.16
+Vvv-Venlo,1.35,1.5,0.15
+Viborg Fodsports Forening,1.65,1.79,0.15
+Ural Yekaterinburg,1.23,1.08,0.15
+Sparta Rotterdam,1.49,1.34,0.15
+Southampton Football Club,1.26,1.11,0.15
+Rayo Vallecano De Madrid S.A.D.,1.28,1.12,0.15
+Apo Levadiakos Football Club,1.09,0.94,0.15
+Angers Sporting Club De L'Ouest,1.08,0.93,0.15
+Zao Fk Chornomorets Odessa,1.06,1.2,0.14
+Sc Cambuur Leeuwarden,1.36,1.5,0.14
+Real Club Deportivo Mallorca S.A.D.,1.07,1.2,0.14
+Real Betis Balompié S.A.D.,1.64,1.51,0.14
+Panathinaikos Athlitikos Omilos,1.73,1.59,0.14
+Livingston Fc,1.03,1.17,0.14
+Hamilton Academical Fc,1.14,1.0,0.14
+Grupo Desportivo Estoril Praia,1.37,1.23,0.14
+Futbolniy Klub Dynamo Kyiv,1.79,1.94,0.14
+1. Fußballclub Heidenheim 1846,1.36,1.5,0.14
+Montpellier Hérault Sport Club,1.42,1.29,0.13
+Lnz Cherkasy,1.1,0.97,0.13
+Fc Shakhtar Donetsk,2.07,1.93,0.13
+Cd Tondela,1.16,1.02,0.13
+"Футбольный Клуб ""Локомотив"" Москва",1.8,1.68,0.12
+Unión Deportiva Las Palmas S.A.D.,1.12,1.24,0.12
+Sk Beveren,1.24,1.35,0.12
+Saint Johnstone Football Club,0.85,0.98,0.12
+Royal Excel Mouscron (-2022),1.0,0.88,0.12
+Mke Ankaragücü,1.25,1.12,0.12
+Ionikos Nikeas,0.82,0.7,0.12
+Fußball-Club Augsburg 1907,1.28,1.4,0.12
+Excelsior Rotterdam,1.52,1.4,0.12
+Association De La Jeunesse Auxerroise,1.18,1.06,0.12
+Us Sassuolo,1.41,1.52,0.11
+Unione Sportiva Lecce,0.93,0.82,0.11
+Pendikspor,1.16,1.05,0.11
+Niki Volou,1.25,1.36,0.11
+Fc Ingulets Petrove,0.78,0.89,0.11
+Empoli Football Club S.R.L.,1.08,1.19,0.11
+Elche Cf,1.07,0.96,0.11
+Borussia Verein Für Leibesübungen 1900 Mönchengladbach,1.84,1.73,0.11
+Wolverhampton Wanderers Football Club,1.21,1.11,0.1
+Willem Ii,1.14,1.04,0.1
+Portimonense Sc,1.03,0.93,0.1
+Panionios Athens,1.5,1.6,0.1
+Konyaspor,1.38,1.28,0.1
+Granada Cf,1.24,1.34,0.1
+Rotor Volgograd,1.0,0.91,0.09
+Inverness Caledonian Thistle Fc,2.29,2.38,0.09
+Getafe Club De Fútbol S.A.D. Team Dubai,0.99,1.08,0.09
+Futebol Clube De Arouca,1.13,1.21,0.09
+Futbol Club Barcelona,2.23,2.15,0.09
+Fodbold Club Midtjylland,1.76,1.85,0.09
+Fc Vizela,1.09,1.0,0.09
+Burnley Fc,0.97,1.06,0.09
+Ac Horsens,1.35,1.26,0.09
+Fc Rukh Lviv,1.15,1.07,0.08
+Sportverein Werder Bremen Von 1899,1.4,1.47,0.07
+Rwd Molenbeek,1.0,1.07,0.07
+Real Club Celta De Vigo S. A. D.,1.4,1.48,0.07
+Pfk Tambov (-2021),0.73,0.67,0.07
+Parma Calcio 1913,1.18,1.25,0.07
+Leicester City Football Club,1.59,1.52,0.07
+Koninklijke Voetbalclub Kortrijk,1.11,1.04,0.07
+Fk Fakel Voronezh,0.92,0.85,0.07
+Fc Schalke 04,1.09,1.02,0.07
+Fc Rubin Kazan,1.2,1.13,0.07
+Cádiz Cf,0.92,0.99,0.07
+Brighton And Hove Albion Football Club,1.58,1.51,0.07
+Stade De Reims,1.17,1.11,0.06
+Pfk Lviv,0.84,0.79,0.05
+Istanbulspor,1.03,0.97,0.05
+Deportivo Alavés S.A.D.,1.0,1.05,0.05
+Club Atlético Osasuna,1.17,1.22,0.05
+Clermont Foot 63,1.02,0.96,0.05
+Benevento Calcio,1.1,1.14,0.05
+Altay Sk,1.05,1.0,0.05
+Volou Neos Podosferikos Syllogos,1.06,1.09,0.04
+Spezia Calcio,1.33,1.29,0.04
+Real Sociedad De Fútbol S.A.D.,1.39,1.35,0.04
+Football Club Groningen,1.17,1.22,0.04
+Fk Khimki,1.37,1.33,0.04
+Cs Marítimo,0.94,0.91,0.04
+Association Football Club Bournemouth,1.45,1.48,0.04
+Amkar Perm,2.71,2.75,0.04
+1.Fc Köln,1.41,1.37,0.04
+Vitesse Arnhem,1.31,1.34,0.03
+Toulouse Football Club,1.26,1.29,0.03
+Royale Union Saint-Gilloise,1.88,1.84,0.03
+Panetolikos Agrinio,0.94,0.97,0.03
+Norwich City,0.79,0.76,0.03
+Frosinone Calcio,1.36,1.33,0.03
+Fc Zorya Lugansk,1.49,1.52,0.03
+Arsenal Tula,1.28,1.31,0.03
+Almere City Football Club,0.94,0.97,0.03
+Torino Calcio,1.23,1.21,0.02
+Sv Zulte Waregem,1.43,1.41,0.02
+Sporting Clube Farense,1.08,1.06,0.02
+Royal Charleroi Sporting Club,1.28,1.3,0.02
+Fk Dinamo Moskva,1.93,1.91,0.02
+Sivasspor Kulübü,1.31,1.31,0.01
+Futebol Clube De Famalicão,1.21,1.2,0.01
+Football Club København,1.97,1.96,0.01
+Boavista Futebol Clube,1.15,1.16,0.01
+1. Fußball- Und Sportverein Mainz 05,1.48,1.47,0.01
+Veria Nps,1.0,1.0,0.0
+Sk Tavriya Simferopol ( - 2022),2.0,2.0,0.0
+Saint Mirren Football Club,1.2,1.2,0.0
+Prins Hendrik Ende Desespereert Nimmer Combinatie Zwolle,1.18,1.18,0.0
+Fk Livyi Bereh,0.79,0.79,0.0
+Fc Metz,1.04,1.04,0.0
+Catania Fc,1.0,1.0,0.0
+Associazione Calcio Milan,1.79,1.79,0.0

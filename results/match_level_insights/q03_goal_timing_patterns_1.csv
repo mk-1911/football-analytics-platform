@@ -1,0 +1,449 @@
+club_id,club_name,goals_0_15,goals_16_30,goals_31_45,goals_46_60,goals_61_75,goals_76_plus
+3,1.Fc Köln,50,62,87,67,80,123
+4,1.Fc Nuremberg,14,19,22,24,27,39
+5,Associazione Calcio Milan,125,152,167,177,156,225
+6,Adanaspor,3,7,4,3,6,9
+10,Arminia Bielefeld,14,15,15,25,20,21
+11,Arsenal Football Club,162,197,215,206,211,270
+12,Associazione Sportiva Roma,149,160,198,185,191,246
+13,Club Atlético De Madrid S.A.D.,135,179,180,194,197,293
+15,Bayer 04 Leverkusen Fußball,154,176,186,181,202,256
+16,Borussia Dortmund,161,200,228,217,216,325
+18,Borussia Verein Für Leibesübungen 1900 Mönchengladbach,126,132,159,145,136,194
+19,Brescia Calcio,11,9,7,10,11,14
+20,Bursaspor,40,47,67,48,48,75
+23,Eintracht Braunschweig,5,8,6,10,11,17
+24,Eintracht Frankfurt Fußball Ag,115,136,141,153,156,184
+27,Fc Bayern München,218,275,316,281,297,372
+29,Everton Football Club,93,114,133,113,104,179
+31,Liverpool Football Club,160,213,240,234,238,288
+33,Fc Schalke 04,69,91,98,105,95,149
+35,Fußball-Club St. Pauli Von 1910,5,13,10,11,14,21
+36,Fenerbahçe Spor Kulübü,123,146,198,150,177,273
+38,Fortuna Düsseldorf,20,18,40,22,33,54
+39,1. Fußball- Und Sportverein Mainz 05,94,101,116,90,100,156
+40,Fc Girondins Bordeaux,65,81,93,88,85,99
+41,Hamburger Sv,31,50,36,46,53,69
+42,Hannover 96,39,52,57,55,58,77
+43,Heart Of Midlothian Football Club,71,93,89,107,104,127
+44,Hertha Bsc,50,70,89,88,97,110
+46,Football Club Internazionale Milano S.P.A.,138,153,205,188,194,265
+47,Iraklis Thessaloniki,15,8,16,10,16,32
+58,Royal Sporting Club Anderlecht,97,110,152,125,150,220
+60,Sport-Club Freiburg,82,92,103,112,117,151
+65,Spvgg Greuther Fürth,12,9,11,14,16,24
+79,Verein Für Bewegungsspiele Stuttgart 1893,82,96,104,101,106,147
+80,Verein Für Leibesübungen Bochum 1848 Fußballgemeinschaft,22,31,39,32,39,38
+82,Verein Für Leibesübungen Wolfsburg,124,117,127,131,130,183
+86,Sportverein Werder Bremen Von 1899,77,97,118,96,104,159
+89,1. Fußballclub Union Berlin,48,43,58,50,62,72
+105,Sv Darmstadt 98,18,27,23,24,16,32
+114,Beşiktaş Jimnastik Kulübü,114,125,175,168,168,216
+121,Fk Dinamo Moskva,73,94,118,101,90,145
+124,Rangers Football Club,116,138,164,142,143,200
+126,Çaykur Rizespor Kulübü,58,52,68,63,88,104
+127,Sc Paderborn 07,17,16,22,28,23,27
+128,Ao Xanthi,32,49,56,50,53,64
+130,Parma Calcio 1913,43,54,66,47,52,85
+131,Futbol Club Barcelona,193,261,315,303,307,399
+132,Nooit Opgeven Altijd Doorzetten Aangenaam Door Vermaak En Nuttig Door Ontspanning Combinatie Breda,27,37,39,47,41,68
+133,Sc Cambuur Leeuwarden,31,46,45,41,57,69
+141,Galatasaray Spor Kulübü,130,141,191,163,154,225
+142,Real Zaragoza,12,12,12,11,7,18
+148,Tottenham Hotspur Football Club,157,164,189,215,213,267
+150,Real Betis Balompié S.A.D.,102,110,124,109,121,206
+152,Samsunspor,14,7,9,17,16,24
+157,Koninklijke Atletiek Associatie Gent,100,111,143,133,141,198
+162,Association Sportive De Monaco Football Club,109,141,146,140,161,189
+167,Fußball-Club Augsburg 1907,83,81,103,107,85,143
+169,Panionios Athens,37,57,56,64,43,73
+172,Royal Charleroi Sporting Club,61,74,74,97,82,151
+173,Odense Boldklub,78,71,86,76,77,116
+180,Southampton Football Club,82,104,108,106,106,118
+190,Football Club København,121,144,143,157,170,223
+192,Roda Jc Kerkrade,28,30,54,36,45,58
+200,Football Club Utrecht,105,88,129,139,143,207
+202,Football Club Groningen,73,75,100,91,106,126
+204,Lierse Sk (- 2018),5,17,9,21,17,25
+206,Brøndby Idrætsforening,93,108,126,128,131,151
+232,Fk Spartak Moskva,99,127,111,121,114,181
+234,Feyenoord Rotterdam,152,168,216,196,203,258
+235,Rooms Katholieke Combinatie Waalwijk,53,51,51,53,51,98
+237,Real Club Deportivo Mallorca S.A.D.,30,48,36,44,44,68
+244,Olympique De Marseille,102,117,155,155,141,208
+252,Genoa Cricket And Football Club,73,74,83,94,90,133
+265,Panathinaikos Athlitikos Omilos,95,89,136,113,126,182
+269,Kieler Sportvereinigung Holstein Von 1900,7,13,11,9,12,31
+273,Stade Rennais Football Club,108,99,111,118,115,176
+276,Verona Hellas Football Club,73,52,79,79,91,100
+281,Manchester City Football Club,224,228,261,269,282,348
+289,Sunderland Afc,23,30,44,24,38,54
+290,Association De La Jeunesse Auxerroise,9,12,16,8,16,13
+294,Sport Lisboa E Benfica,166,190,235,226,219,301
+306,Sportclub Heerenveen,93,89,126,105,121,186
+317,Football Club Twente,102,121,125,116,125,174
+331,Club Atlético Osasuna,58,61,54,67,69,106
+336,Sporting Clube De Portugal,150,166,199,164,192,249
+338,Futbolniy Klub Dynamo Kyiv,109,153,185,140,149,226
+339,Dnipro Dnipropetrovsk (-2020),41,42,55,57,63,83
+347,Fc Metz,34,35,38,42,43,53
+350,Sheffield United,15,25,29,27,32,49
+354,Yellow-Red Koninklijke Voetbalclub Mechelen,68,60,98,89,77,129
+366,Real Valladolid Club De Fútbol S.A.D.,45,35,45,53,52,80
+367,Rayo Vallecano De Madrid S.A.D.,63,66,81,63,74,101
+368,Sevilla Fútbol Club S.A.D.,142,158,204,184,171,265
+369,Lyngby Boldklubben Af 1921,27,41,56,39,46,65
+370,Aberdeen Football Club,102,120,136,137,129,157
+371,The Celtic Football Club,201,232,257,242,217,356
+379,West Ham United Football Club,88,111,145,125,138,170
+380,Us Salernitana 1919,23,19,17,24,28,34
+383,Eindhovense Voetbalvereniging Philips Sport Vereniging,186,202,232,231,235,356
+385,Fortuna Sittardia Combinatie,44,45,50,54,54,80
+398,Società Sportiva Lazio S.P.A.,149,160,182,164,160,244
+399,Leeds United,26,21,28,34,31,49
+403,Willem Ii,54,79,76,83,68,83
+405,Aston Villa Football Club,77,79,93,77,100,123
+410,Udinese Calcio,79,92,138,104,106,146
+415,Toulouse Football Club,51,64,76,76,79,107
+416,Torino Calcio,83,98,126,136,134,163
+417,Olympique Gymnaste Club Nice Côte D'Azur,92,97,119,106,114,140
+418,Real Madrid Club De Fútbol,211,255,283,262,265,447
+430,Associazione Calcio Fiorentina,127,144,174,144,173,220
+441,Apollon Smyrnis,18,23,21,27,38,33
+443,Vejle Boldklub,13,30,37,36,31,48
+449,Trabzonspor Kulübü,105,124,125,133,125,185
+458,Palermo Fc,35,28,28,24,25,43
+465,Saint Mirren Football Club,60,53,77,62,61,99
+467,Nijmegen Eendracht Combinatie,44,52,87,71,78,108
+468,Sparta Rotterdam,42,59,56,67,58,96
+472,Unión Deportiva Las Palmas S.A.D.,30,30,36,54,39,72
+475,Koninklijke Sint-Truidense Voetbalvereniging,43,50,52,55,62,106
+498,Ksc Lokeren (- 2020),41,35,41,40,52,60
+499,Vitesse Arnhem,91,118,144,128,141,164
+506,Juventus Football Club,158,188,187,178,229,274
+511,Dundee Football Club,60,60,63,54,58,90
+512,Stoke City,43,41,62,57,37,60
+520,Cercle Brugge Koninklijke Sportvereniging,49,50,75,51,61,94
+524,Gaziantepspor (- 2020),24,22,27,30,27,42
+533,Turn- Und Sportgemeinschaft 1899 Hoffenheim Fußball-Spielbetriebs,117,125,129,153,125,203
+543,Wolverhampton Wanderers Football Club,50,47,66,53,77,95
+553,Ionikos Nikeas,6,5,11,8,6,12
+566,Beerschot Ac,6,1,2,5,5,12
+583,Paris Saint-Germain Football Club,192,210,243,223,236,325
+589,Antalyaspor,54,76,110,89,63,128
+595,Sc Bastia,19,29,35,36,31,44
+601,Koninklijke Voetbalclub Kortrijk,68,74,71,84,91,108
+603,Cardiff City,12,18,12,25,18,28
+605,Aris Thessalonikis,40,56,62,60,73,89
+607,Venezia Football Club,14,9,10,12,14,24
+610,Afc Ajax Amsterdam,189,226,242,247,252,312
+618,Association Sportive De Saint-Étienne Loire,73,83,75,87,107,121
+621,Athletic Club Bilbao,118,140,145,131,146,192
+631,Chelsea Football Club,164,192,226,205,211,264
+641,Middlesbrough Fc,10,10,10,20,12,19
+642,De Graafschap Doetinchem,13,15,22,16,24,30
+653,Omilos Filathlon Irakliou Fc,46,67,54,53,55,87
+660,Fc Shakhtar Donetsk,133,163,206,176,192,257
+667,Racing Club De Strasbourg Alsace,38,71,58,51,74,93
+677,Ipswich Town Football Club,14,8,21,12,8,21
+678,Aarhus Gymnastik Forening,73,79,92,81,88,134
+681,Real Sociedad De Fútbol S.A.D.,134,122,146,145,154,176
+683,Olympiakos Syndesmos Filathlon Peiraios,158,158,190,197,213,281
+703,Nottingham Forest Football Club,30,27,31,25,29,34
+714,Reial Club Deportiu Espanyol De Barcelona S.A.D.,66,75,94,97,83,143
+720,Futebol Clube Do Porto,155,158,209,202,194,284
+723,Almere City Football Club,13,13,11,9,15,21
+724,Fc Volendam,16,11,16,15,20,28
+738,Le Havre Athletic Club,9,8,10,11,13,14
+749,Empoli Football Club S.R.L.,49,55,55,59,62,76
+750,Fc Sochaux-Montbéliard,11,7,13,17,13,17
+762,Newcastle United Football Club,76,105,132,103,107,138
+798,Excelsior Rotterdam,52,59,56,58,60,75
+800,Atalanta Bergamasca Calcio S.P.A.,116,162,179,179,178,204
+820,Genclerbirligi Ankara,33,49,56,53,66,69
+825,Eskisehirspor,18,18,24,26,36,47
+826,Racing Club De Lens,37,52,58,47,42,68
+833,Denizlispor,4,8,12,11,12,22
+855,Ea Guingamp,27,30,36,43,56,62
+862,Chievo Verona,38,33,46,46,41,66
+865,Fodbold Club Midtjylland,102,124,157,125,154,215
+868,Mke Ankaragücü,24,34,22,27,46,48
+873,Crystal Palace Football Club,68,69,96,98,101,155
+897,Deportivo De La Coruña,28,39,43,44,31,57
+903,Hibernian Football Club,66,86,91,94,110,125
+924,Istanbulspor,7,9,10,9,13,21
+931,Fulham Football Club,36,53,61,57,76,81
+932,"Футбольный Клуб ""Локомотив"" Москва",79,104,108,114,122,186
+940,Real Club Celta De Vigo S. A. D.,84,112,133,117,120,180
+947,Boldklubben Af 1893,4,11,10,8,8,18
+964,Ao Fk Zenit Sankt-Peterburg,116,153,175,146,192,261
+968,Koninklijke Voetbal Club Westerlo,34,38,52,36,45,58
+969,Montpellier Hérault Sport Club,79,93,92,121,101,126
+976,Cf União Madeira (-2021),9,13,10,11,8,7
+979,Moreirense Futebol Clube,56,61,94,61,64,99
+982,Clube Desportivo Nacional,39,44,47,64,46,73
+984,West Bromwich Albion,55,35,56,61,54,67
+985,Manchester United Football Club,123,181,205,179,195,280
+987,Motherwell Football Club,98,100,96,100,103,135
+989,Association Football Club Bournemouth,62,61,72,61,75,118
+993,Córdoba Cf,10,10,6,7,9,14
+995,Football Club De Nantes,59,74,71,79,72,108
+1003,Leicester City Football Club,74,98,110,114,112,166
+1005,Unione Sportiva Lecce,22,20,35,29,37,48
+1010,Watford Fc,46,36,39,44,56,69
+1025,Bologna Football Club 1909,70,83,92,109,100,140
+1031,Luton Town,11,14,17,22,16,35
+1032,Reading Fc,13,8,14,15,25,36
+1038,Uc Sampdoria,62,72,104,89,105,142
+1039,Queens Park Rangers,8,14,19,13,20,24
+1041,Olympique Lyonnais,103,151,169,159,181,248
+1047,Calcio Como,3,4,16,15,6,8
+1049,Valencia Club De Fútbol S. A. D.,106,130,157,135,149,203
+1050,Villarreal Club De Fútbol S.A.D.,109,138,174,146,163,241
+1053,Aalborg Boldspilklub,82,86,97,113,108,130
+1063,Viborg Fodsports Forening,39,53,49,61,47,75
+1071,Wigan Athletic,11,18,21,22,16,29
+1075,Sporting Clube De Braga,141,127,182,145,162,247
+1082,Lille Olympique Sporting Club,79,96,144,115,129,165
+1083,Fk Rostov,62,81,106,85,96,139
+1084,Málaga Cf,33,40,64,42,54,77
+1085,Vitória Setúbal Fc,40,49,40,42,43,83
+1090,Alkmaar Zaanstreek,143,165,196,172,183,261
+1091,Panthessalonikios Athlitikos Omilos Konstantinoupoliton,134,164,170,184,169,273
+1095,Estac Troyes,28,28,32,32,19,46
+1096,Royal Antwerp Football Club,63,63,76,61,68,113
+1108,Deportivo Alavés S.A.D.,57,30,48,70,56,96
+1110,Huddersfield Town,17,12,14,17,12,20
+1123,Norwich City,22,29,31,34,35,39
+1124,Fk Fakel Voronezh,14,9,19,16,14,24
+1132,Burnley Fc,60,39,63,45,58,82
+1147,Ac Ajaccio,20,8,23,5,17,26
+1148,Brentford Football Club,27,46,49,35,42,66
+1158,Fc Lorient,55,55,74,77,56,103
+1159,As Nancy-Lorraine,8,9,16,9,11,14
+1160,Nîmes Olympique,17,9,22,19,24,35
+1162,Sm Caen,24,21,36,19,36,49
+1177,Silkeborg Idrætsforening,49,62,71,63,86,102
+1184,Koninklijke Racing Club Genk,102,128,139,133,134,193
+1186,Torpedo Moscow,10,10,14,17,14,22
+1210,Us Livorno 1915,6,9,8,9,9,11
+1237,Brighton And Hove Albion Football Club,54,63,79,78,67,114
+1241,Livingston Fc,36,34,41,46,32,52
+1244,Club Deportivo Leganés S.A.D.,29,23,36,40,42,56
+1245,Kas Eupen,39,41,51,50,33,73
+1268,Ado Den Haag,49,62,72,57,75,111
+1269,Prins Hendrik Ende Desespereert Nimmer Combinatie Zwolle,85,89,78,101,112,141
+1283,Fc Emmen,17,20,31,44,26,45
+1301,Cs Marítimo,56,64,97,79,62,94
+1304,Heracles Almelo,74,71,108,95,128,154
+1387,Siena Fc,4,9,10,11,11,12
+1390,Cagliari Calcio,50,72,85,80,93,130
+1411,Raec Mons (- 2015),4,17,15,12,13,16
+1416,Amiens Sc,15,13,16,12,16,27
+1420,Angers Sporting Club De L'Ouest,43,52,54,59,51,78
+1421,Stade De Reims,72,60,65,70,68,100
+1423,Valenciennes Fc,12,10,12,13,15,24
+1426,Vvv-Venlo,20,31,43,36,35,59
+1429,Cesena Fc,6,12,14,13,15,19
+1435,Go Ahead Eagles,54,59,57,49,55,92
+1436,Sc Beira-Mar,11,6,6,11,6,9
+1455,Fc Dordrecht,3,5,5,3,13,17
+1465,Grupo Desportivo Estoril Praia,63,66,71,64,73,113
+1467,Göztepe Sportif Yatırımlar A.Ş.,39,31,58,37,50,60
+1506,Kardemir Karabükspor,16,21,35,29,35,42
+1519,Dundee United Football Club,59,59,69,61,70,110
+1531,Elche Cf,29,25,38,30,41,57
+1533,Sd Eibar,47,53,53,65,65,73
+1627,Catania Fc,15,17,13,17,27,18
+1894,Hvidovre If,10,8,17,14,16,27
+2036,1. Fußballclub Heidenheim 1846,18,22,20,25,30,41
+2079,Veria Nps,19,25,31,28,29,47
+2227,Sk Tavriya Simferopol ( - 2022),16,11,9,11,8,19
+2239,Us Cremonese,11,13,8,14,10,36
+2282,Club Brugge Koninklijke Voetbalvereniging,137,139,181,162,170,211
+2288,Swansea City,45,43,45,61,68,82
+2292,Elazigspor,8,6,16,13,12,14
+2293,Konyaspor,68,74,94,81,75,130
+2323,Orduspor,8,4,6,3,9,5
+2375,Altay Sk,4,4,8,7,5,11
+2381,Sivasspor Kulübü,70,88,103,98,85,147
+2410,Pfk Cska Moskva,106,115,158,126,133,179
+2414,Ac Horsens,49,40,51,51,35,63
+2420,Vitória Sport Clube,98,91,121,88,117,172
+2423,Clube Desportivo Santa Clara,31,37,56,43,44,53
+2424,Gil Vicente Futebol Clube,26,50,54,51,69,86
+2425,Rio Ave Futebol Clube,53,68,111,90,78,122
+2431,Club Football Estrela Da Amadora,8,8,8,12,10,17
+2439,Kuban Krasnodar (-2018),23,31,31,29,34,34
+2441,Athlitiki Enosi Konstantinoupoleos,96,101,123,101,110,177
+2448,Sporting Gijón,19,15,17,21,21,34
+2451,Inverness Caledonian Thistle Fc,51,43,48,64,56,83
+2457,B Sad,19,16,27,21,18,25
+2477,Karpaty Lviv (-2021),26,37,39,36,41,48
+2503,Boavista Futebol Clube,51,60,63,66,64,81
+2553,Kilmarnock Football Club,72,78,89,95,92,111
+2578,Saint Johnstone Football Club,68,73,86,84,86,131
+2671,Pas Giannina,67,58,77,54,69,83
+2672,Apo Levadiakos Football Club,33,36,57,50,52,71
+2687,Cádiz Cf,29,21,30,31,22,46
+2696,Pfk Krylya Sovetov Samara,53,54,59,67,65,97
+2698,Fc Rubin Kazan,56,66,85,65,91,119
+2700,Anzhi Makhachkala ( -2022),23,28,39,34,41,57
+2703,Spartak Vladikavkaz (-2020),5,5,9,3,9,8
+2715,Rfc Seraing,10,4,14,15,5,10
+2722,Spal,15,22,22,30,21,24
+2727,Oud-Heverlee Leuven,41,44,55,58,55,79
+2740,Vorskla Poltava,45,77,75,75,69,105
+2741,Baltika Kaliningrad,9,12,16,12,12,17
+2759,Ross County Football Club,56,75,79,80,86,117
+2760,Partick Thistle Fc,38,37,31,44,52,45
+2778,Fodbold Club Nordsjælland,110,87,107,97,110,140
+2783,Metalurg Donetsk (- 2015),11,18,29,34,18,25
+2832,Gaziantep Futbol Kulübü A.Ş.,35,35,38,50,40,76
+2861,Kv Oostende,55,45,61,65,60,111
+2919,Associazione Calcio Monza,15,24,28,17,21,33
+2921,Delfino Pescara 1936,12,16,13,15,10,28
+2944,Ankaraspor,19,30,30,22,26,34
+2969,Dijon Fco,26,31,32,30,27,38
+2990,Académica Coimbra,17,16,27,23,20,34
+2995,Fc Paços De Ferreira,52,58,71,77,57,87
+2999,Hamilton Academical Fc,32,54,37,32,61,62
+3008,Hull City,20,21,24,29,33,30
+3057,Royal Standard Club De Liège,93,77,116,100,106,163
+3060,Aps Atromitos Athinon,76,71,83,73,87,147
+3062,Athens Kallithea Football Club,6,9,12,15,3,19
+3205,Kayserispor Kulübü,67,69,89,75,82,103
+3209,Pendikspor,5,6,7,3,7,14
+3216,Mersin Talimyurdu Sk,14,16,18,21,17,30
+3268,Casa Pia Atlético Clube,9,19,23,22,21,26
+3302,Ud Almería,30,31,53,35,40,43
+3325,Gd Chaves,20,22,40,31,36,62
+3327,Fc Penafiel,11,8,10,10,9,8
+3329,Futebol Clube De Famalicão,32,30,54,41,44,65
+3336,Desportivo Aves (- 2020),19,16,23,19,18,23
+3349,Cd Feirense,23,20,20,21,27,28
+3368,Levante Ud,56,70,75,88,79,115
+3385,Panserraikos Serres,13,15,15,11,15,31
+3426,Esbjerg Fb,45,49,73,62,72,87
+3508,Sv Zulte Waregem,69,61,88,80,104,146
+3522,Spezia Calcio,23,23,36,29,34,45
+3524,Clermont Foot 63,15,6,25,21,19,23
+3558,Gfc Ajaccio,4,6,12,3,8,4
+3592,Fk Kryvbas Kryvyi Rig,16,18,31,33,24,28
+3609,Rotor Volgograd,1,6,5,10,7,8
+3690,Ska Khabarovsk,7,6,7,4,17,18
+3691,Tom Tomsk,6,14,10,12,5,14
+3709,Getafe Club De Fútbol S.A.D. Team Dubai,66,68,96,77,84,135
+3714,Enisey Krasnoyarsk,6,8,12,17,11,20
+3719,Fk Khimki,22,25,20,36,30,53
+3725,Rfk Akhmat Grozny,60,70,103,79,90,105
+3729,Arsenal Tula,35,45,42,31,40,49
+3840,Adana Demirspor Kulübü,18,30,46,37,34,57
+3911,Stade Brestois 29,39,48,54,49,52,74
+3948,Royale Union Saint-Gilloise,37,47,52,49,52,65
+3999,Pas Lamia 1964,35,28,39,36,42,43
+4083,Fc Crotone,21,28,26,21,22,28
+4084,As Cittadella,3,10,11,7,8,18
+4102,Ac Carpi,6,8,9,10,16,19
+4128,Amkar Perm,25,48,30,19,23,43
+4171,Benevento Calcio,11,14,13,22,16,27
+4294,Sporting Clube Farense,12,19,24,18,11,29
+4482,Volyn Lutsk,22,30,34,24,15,43
+4603,Ae Larisa,21,21,27,33,31,40
+4750,Sc Olhanense,8,8,7,9,11,11
+4795,Fc Ingolstadt 04,11,14,13,11,18,19
+5219,Aok Kerkyra,14,28,18,15,22,23
+5220,Gs Ergotelis,8,13,20,21,20,16
+5358,Sd Huesca,13,7,18,23,24,28
+5572,Niki Volou,1,8,4,5,9,7
+5724,Randers Fodbold Club,73,79,107,96,85,113
+5781,Skive Ik,10,16,8,15,21,18
+5817,Sønderjyske Fodbold,62,65,88,93,72,128
+5818,Hobro Ik,28,21,41,34,28,45
+5834,Lystrup If,0,0,1,0,0,0
+6195,Società Sportiva Calcio Napoli,153,176,198,194,231,259
+6414,Metalist Kharkiv (- 2016),20,28,35,32,36,54
+6418,Panetolikos Agrinio,50,58,55,51,70,92
+6574,Us Sassuolo,76,101,117,98,111,126
+6646,Fatih Karagümrük,26,31,51,35,31,55
+6676,A.G.S Asteras Tripolis,65,79,100,96,87,133
+6890,İstanbul Başakşehir Futbol Kulübü,88,103,114,125,110,185
+6894,Kayseri Erciyesspor,9,8,13,19,7,21
+6912,Fc Vizela,14,13,18,20,27,26
+6992,Zao Fk Chornomorets Odessa,47,47,64,44,51,62
+6993,Fk Mariupol,31,32,43,37,37,64
+6994,Metalurg Zaporizhya (-2016),5,7,13,6,14,19
+6996,Goverla Uzhgorod (- 2016),16,11,16,21,16,19
+7160,Eyüp Spor Kulübü,8,7,5,5,12,5
+7179,Cd Tondela,42,39,43,36,39,73
+7185,Panthrakikos Komotini,23,23,30,31,24,36
+7197,Potenza Calcio,0,0,0,1,0,1
+7378,Portimonense Sc,38,53,62,27,44,77
+7775,Hatayspor Futbol Kulübü,22,37,33,38,39,42
+8024,Futebol Clube De Arouca,47,42,47,50,53,82
+8838,Zirka Kropyvnytskyi,4,10,9,7,9,15
+8927,Burntisland Shipyard Fc,0,0,1,0,0,0
+8970,Frosinone Calcio,21,17,23,23,27,31
+9007,Arsenal Kyiv,12,11,11,7,17,16
+9010,Fc Verbroedering Denderhoutem Denderleeuw Eendracht Hekelgem,8,4,7,4,3,7
+10484,Kasımpaşa Spor Kulübü,85,90,123,113,110,166
+10690,Fc Zorya Lugansk,72,90,90,98,118,153
+11126,Mordovia Saransk (-2020),13,13,12,23,20,18
+11127,Ural Yekaterinburg,58,49,82,62,58,98
+11282,Alanyaspor,50,63,89,66,76,121
+11688,Giresunspor,5,13,8,10,18,23
+12275,Kolding If,7,5,12,17,18,32
+12321,Girona Fútbol Club S. A. D.,34,51,66,52,57,71
+12438,Volga Nizhniy Novgorod (- 2016),7,7,8,6,13,11
+14171,Thonon Évian Grand Genève Fc,15,17,18,17,25,34
+14589,Fc Orenburg,33,40,46,44,43,66
+16239,Desna Chernigiv,16,24,19,31,19,41
+16245,Fk Sevastopol (- 2014),5,2,12,6,7,6
+16247,Pfk Stal Kamyanske (-2018),8,20,6,16,15,21
+16704,Fk Krasnodar,91,115,126,148,144,196
+16795,Granada Cf,45,70,71,59,78,110
+18105,Pfk Lviv,14,19,24,14,17,19
+18303,Fc Oleksandriya,48,50,51,60,56,91
+19657,Vendsyssel Ff,14,17,20,11,16,21
+19771,Akhisarspor,35,30,43,52,52,78
+19789,Yeni Malatyaspor,19,24,43,28,41,55
+20100,Fc Vestsjaelland,20,12,11,22,16,18
+20603,Bonnyrigg Rose Fc,6,5,7,8,9,13
+20698,Balikesirspor,6,8,7,9,9,9
+21957,Ao Platanias,23,33,41,29,36,43
+22110,Fc Helsingör,10,21,10,8,11,20
+23611,Olimpik Donetsk,19,32,21,43,42,42
+23826,Rasenballsport Leipzig,118,115,129,146,142,171
+24245,Ümraniyespor,4,6,8,7,7,9
+26459,Nk Veres Rivne,22,27,29,20,29,43
+28095,Fk Ufa,26,29,36,37,43,72
+28643,Sk Beveren,42,31,52,51,51,79
+28956,Ael Kalloni,13,15,17,12,21,23
+29228,Royal Excel Mouscron (-2022),25,32,53,34,45,54
+30120,Ae Kifisias,10,5,10,9,12,10
+39097,Fk Obolon Kyiv,4,6,4,15,10,11
+39722,Erzurumspor Fk,6,10,15,10,18,21
+40426,Fc Tosno (-2018),7,8,5,7,7,17
+41201,Pfk Tambov (-2021),10,8,16,13,15,19
+41231,Fc Sochi,36,33,51,31,45,62
+41274,Koninklijke Beerschot Voetbalclub Antwerpen,11,18,13,19,22,34
+44006,Bodrumspor Spor Faaliyetleri Anonim Şirketi,2,4,3,3,3,8
+48332,Fk Kolos Kovalivka,18,21,25,22,33,32
+48726,Fc Rukh Lviv,12,29,21,29,28,40
+49364,Fc Ingulets Petrove,11,16,21,17,13,22
+49702,Fk Nizhny Novgorod,15,15,28,22,30,30
+53646,Fk Polissya Zhytomyr,9,12,16,10,14,26
+54189,Rwd Molenbeek,1,8,6,3,7,6
+55686,Metalist 1925 Kharkiv,12,12,13,14,17,22
+60551,Sc Dnipro-1,30,39,45,44,36,60
+60949,Volou Neos Podosferikos Syllogos,22,21,32,38,29,51
+61825,Fc Minaj,17,10,17,12,23,19
+63007,Lnz Cherkasy,4,4,10,10,11,22
+68608,Cf Os Belenenses,25,31,21,32,44,42
+71985,Akron Togliatti,9,4,17,12,15,12
+75231,Dinamo Makhachkala,2,6,9,1,7,11
+77590,Fc Avrasya,1,0,0,0,0,0
+83678,Metalist Kharkiv,7,7,4,7,7,7
+85465,Fk Karpaty Lviv,4,4,9,6,5,10
+86209,Fk Livyi Bereh,3,2,3,4,3,7
+110302,Avs - Futebol Sad,1,2,8,4,5,5

@@ -15,6 +15,10 @@
         <tools />
         <mcp-servers />
       </assistant-state>
+      <assistant-state connection-id="548f7589-41fc-4659-a6e5-ca8be18d972b" assistant-type="SELECT_AI" default-profile-name="" selected-chat-id="" availability="UNAVAILABLE" acknowledgement="NONE">
+        <tools />
+        <mcp-servers />
+      </assistant-state>
       <assistant-state connection-id="virtual-oracle-connection" assistant-type="PUBLIC" default-profile-name="" selected-chat-id="" availability="UNAVAILABLE" acknowledgement="NONE">
         <tools />
         <mcp-servers />
@@ -45,11 +49,16 @@
     <retain-sticky-names value="false" />
   </component>
   <component name="DBNavigator.Project.FileConnectionMappingManager">
-    <mapping file-url="file://$PROJECT_DIR$/scripts/sql/market_and_transfers_analysis/q01_inflation_over_time.sql" connection-id="548f7589-41fc-4659-a6e5-ca8be18d972b" session-id="MAIN" current-schema="main" />
+    <mapping file-url="file://$PROJECT_DIR$/sql/03_market_and_transfer_analysis.sql" connection-id="548f7589-41fc-4659-a6e5-ca8be18d972b" session-id="MAIN" current-schema="main" />
   </component>
   <component name="DBNavigator.Project.ObjectQuickFilterManager">
     <last-used-operator value="EQUAL" />
     <filters />
+  </component>
+  <component name="DBNavigator.Project.ScriptExecutionManager" clear-outputs="true">
+    <recently-used-interfaces>
+      <mapping database-type="SQLITE" interface-id="DEFAULT" />
+    </recently-used-interfaces>
   </component>
   <component name="DBNavigator.Project.Settings">
     <states>
@@ -68,18 +77,8 @@
           <driver-source value="BUNDLED" />
           <driver-library value="G:\Data Analysis Portfolio\sql-excel-portfolio\My Projects\Football-analysis\data\raw\football.db" />
           <driver value="" />
-          <url-type value="FILE" />
-          <host value="" />
-          <port value="" />
-          <database value="" />
-          <tns-folder value="" />
-          <tns-profile value="" />
-          <server-type value="" />
-          <protocol value="" />
-          <url-parameters />
-          <files>
-            <file path="G:\Data Analysis Portfolio\sql-excel-portfolio\My Projects\Football-analysis\data\raw\football.db" schema="main" />
-          </files>
+          <url-type value="CUSTOM" />
+          <url value="jdbc:sqlite:F:\Football data\data\clean\football.db" />
           <type value="NONE" />
           <user value="" />
           <token-type value="" />

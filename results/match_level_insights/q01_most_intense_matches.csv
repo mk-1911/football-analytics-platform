@@ -1,11 +1,11 @@
-#,game_id,date,home_team,away_team,total_goals
-1,4115636,2023-08-08 00:00:00,Fc Avrasya,Kolding If,20
-2,3224824,2019-08-08 00:00:00,Lystrup If,Skive Ik,17
-3,4104069,2023-08-08 00:00:00,Listrup Uif,Boldklubben Af 1893,16
-4,2599284,2015-08-02 00:00:00,As Cittadella,Potenza Calcio,15
-5,2747349,2016-09-03 00:00:00,Bonnyrigg Rose Fc,Burntisland Shipyard Fc,14
-6,3450515,2020-10-24 00:00:00,Vvv-Venlo,Afc Ajax Amsterdam,13
-7,2594621,2015-12-20 00:00:00,Real Madrid Club De Fútbol,Rayo Vallecano De Madrid S.A.D.,12
-8,2231620,2013-03-30 00:00:00,Fc Bayern München,Hamburger Sv,11
-9,3298478,2020-06-19 00:00:00,Fc Sochi,Fk Rostov,11
-10,2225737,2013-05-19 00:00:00,West Bromwich Albion,Manchester United Football Club,10
+game_id,date,home_away_team,total_goals
+4115636,2023-08-08 00:00:00,Fc Avrasya vs Kolding If,20
+3224824,2019-08-08 00:00:00,Lystrup If vs Skive Ik,17
+4104069,2023-08-08 00:00:00,Listrup Uif vs Boldklubben Af 1893,16
+2599284,2015-08-02 00:00:00,As Cittadella vs Potenza Calcio,15
+2747349,2016-09-03 00:00:00,Bonnyrigg Rose Fc vs Burntisland Shipyard Fc,14
+3450515,2020-10-24 00:00:00,Vvv-Venlo vs Afc Ajax Amsterdam,13
+2594621,2015-12-20 00:00:00,Real Madrid Club De Fútbol vs Rayo Vallecano De Madrid S.A.D.,12
+2231620,2013-03-30 00:00:00,Fc Bayern München vs Hamburger Sv,11
+3298478,2020-06-19 00:00:00,Fc Sochi vs Fk Rostov,11
+2225737,2013-05-19 00:00:00,West Bromwich Albion vs Manchester United Football Club,10

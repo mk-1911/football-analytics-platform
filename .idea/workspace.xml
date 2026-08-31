@@ -5,7 +5,111 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0d3b727d-6ce9-4699-a7db-4a5f75331f4d" name="Changes" comment="coding2">
+      <change afterPath="$PROJECT_DIR$/notebooks/data_profiling.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/results/market_and_transfers_analysis/q01_inflation_over_time_1.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/results/market_and_transfers_analysis/q04_top_transfer_spending_season.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sql/01_club_insights.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sql/02_league_insights.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sql/03_market_and_transfer_analysis.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sql/04_match_insights.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sql/05_player_insights.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sql/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/cleaning.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/club_insights.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/league_insights.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/market_and_transfer_analysis.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/match_insights.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/player_insights.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/visuals/market_and_transfers_analysis/q01_inflation_over_time.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/visuals/market_and_transfers_analysis/q02_net_transfer_spending.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/visuals/market_and_transfers_analysis/q03_return_on_investment.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/visuals/market_and_transfers_analysis/q04_top_transfer_spending_season.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dbnavigator.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dashboard/test.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/league_level_insights/q02_dominant_teams_by_season.csv" beforeDir="false" afterPath="$PROJECT_DIR$/results/league_level_insights/q02_dominant_teams_by_season.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/market_and_transfers_analysis/04_spending_spree_seasons.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/market_and_transfers_analysis/q01_inflation_over_time.csv" beforeDir="false" afterPath="$PROJECT_DIR$/results/market_and_transfers_analysis/q01_inflation_over_time.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/market_and_transfers_analysis/q02_net_spending_efficiency.csv" beforeDir="false" afterPath="$PROJECT_DIR$/results/market_and_transfers_analysis/q02_net_transfer_spending.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/market_and_transfers_analysis/q03_return_on_investment.csv" beforeDir="false" afterPath="$PROJECT_DIR$/results/market_and_transfers_analysis/q03_return_on_investment.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/match_level_insights/q01_most_intense_matches.csv" beforeDir="false" afterPath="$PROJECT_DIR$/results/match_level_insights/q01_most_intense_matches.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/match_level_insights/q05_hl_consistency_index.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/match_level_insights/q06_comeback_matches.csv" beforeDir="false" afterPath="$PROJECT_DIR$/results/match_level_insights/q05_comeback_matches.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/match_level_insights/q07_defensive_efficiency.csv" beforeDir="false" afterPath="$PROJECT_DIR$/results/match_level_insights/q06_defensive_efficiency.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/results/player_insights/q02_clutch_player_impact.csv" beforeDir="false" afterPath="$PROJECT_DIR$/results/player_insights/q02_clutch_player_impact.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/club_insights/q01_goals_per_game_efficiency.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/club_insights/q02_home_away_diff.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/club_insights/q03_club_performance_consistency.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/club_insights/q04_top_players_reliance.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/club_insights/q05_goal_timing_patterns.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/club_insights/q06_squad_depth_efficiency.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/club_insights/q07_club_performance_improvement.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/league_level_insights/q01_league_standings_overview.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/league_level_insights/q02_dominant_teams_by_season.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/league_level_insights/q03_best_offensive_teams.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/league_level_insights/q04_competitve_balance_index.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/league_level_insights/q05_comeback_kings.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/league_level_insights/q06_toughest_league_season.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/league_level_insights/q07_home_away_league_performance.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/league_level_insights/q08_momentum_shift_analysis.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/match_level_insights/q01_most_intense_matches.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/match_level_insights/q02_close_match_impact.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/match_level_insights/q03_goal_timing_patterns.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/match_level_insights/q04_home_away_performance.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/match_level_insights/q05_hl_consistency_index.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/match_level_insights/q06_comeback_matches.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/match_level_insights/q07_defensive_efficiency.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/player_insights/q01_top_players_by_goals.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/player_insights/q02_clutch_player_impact.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/player_insights/q03_valuable_players_by_performance.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/player_insights/q04_impact_of_position.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/player_insights/q05_player_consistency_index.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/player_insights/q06_tight_player_impact.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/python/player_insights/q07_durability_index.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/club_insights/q01_goals_per_game_efficiency.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/club_insights/q02_home_away_diff.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/club_insights/q03_club_performance_consistency.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/club_insights/q04_top_players_reliance.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/club_insights/q05_goal_timing_patterns.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/club_insights/q06_squad_depth_efficiency.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/club_insights/q07_club_performance_improvement.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/league_level_insights/q01_league_standings_overview.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/league_level_insights/q02_dominant_teams_by_season.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/league_level_insights/q03_best_offensive_teams.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/league_level_insights/q04_competitve_balance_index.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/league_level_insights/q05_comeback_kings.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/league_level_insights/q06_toughest_league_season.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/league_level_insights/q07_home_away_league_performance.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/league_level_insights/q08_momentum_shift_analysis.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/market_and_transfers_analysis/q01_inflation_over_time.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/market_and_transfers_analysis/q02_net_spending_efficiency.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/market_and_transfers_analysis/q03_return_on_investment.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/market_and_transfers_analysis/q04_spending_spree_seasons.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/market_and_transfers_analysis/q05_age_transfer_value_curve.sql" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/market_and_transfers_analysis/q06_top_exporting_nationalities.sql" beforeDir="false" afterPath="$PROJECT_DIR$/dashboard/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/market_and_transfers_analysis/q07_league_market_dominance.sql" beforeDir="false" afterPath="$PROJECT_DIR$/data/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/market_and_transfers_analysis/q08_market_value_growth.sql" beforeDir="false" afterPath="$PROJECT_DIR$/docs/analytical_questions.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/market_and_transfers_analysis/q09_spending_performance_correlation.sql" beforeDir="false" afterPath="$PROJECT_DIR$/docs/data_dictionary.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/market_and_transfers_analysis/q10_transfer_fee_distribution.sql" beforeDir="false" afterPath="$PROJECT_DIR$/docs/methodology.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/match_level_insights/q01_most_intense_matches.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/match_level_insights/q02_close_match_impact.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/match_level_insights/q03_goal_timing_patterns.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/match_level_insights/q04_home_away_performance.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/match_level_insights/q05_hl_consistency_index.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/match_level_insights/q06_comeback_matches.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/match_level_insights/q07_defensive_efficiency.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/player_insights/q01_top_players_by_goals.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/player_insights/q02_clutch_player_impact.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/player_insights/q03_valuable_players_by_performance.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/player_insights/q04_impact_of_position.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/player_insights/q05_player_consistency_index.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/player_insights/q06_tight_player_impact.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/sql/player_insights/q07_durability_index.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/visuals/match_level_insights/q05_hl_consistency_index.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/visuals/match_level_insights/q06_comeback_matches_1.png" beforeDir="false" afterPath="$PROJECT_DIR$/visuals/match_level_insights/q05_comeback_matches_1.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/visuals/match_level_insights/q06_comeback_matches_2.png" beforeDir="false" afterPath="$PROJECT_DIR$/visuals/match_level_insights/q05_comeback_matches_2.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/visuals/match_level_insights/q07_defensive_efficiency.png" beforeDir="false" afterPath="$PROJECT_DIR$/visuals/match_level_insights/q06_defensive_efficiency.png" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,6 +135,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="SQL File" />
+        <option value="Jupyter Notebook" />
         <option value="Python Script" />
       </list>
     </option>
@@ -63,9 +168,78 @@
     &quot;accountId&quot;: &quot;80bae2ab-6fd2-4e9c-af42-331a25b7849b&quot;
   }
 }</component>
+  <component name="LogFilters">
+    <option name="FILTER_ERRORS" value="false" />
+    <option name="FILTER_WARNINGS" value="false" />
+    <option name="FILTER_INFO" value="true" />
+    <option name="FILTER_DEBUG" value="true" />
+    <option name="CUSTOM_FILTER" />
+  </component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000000036" />
+      <entry key="S2" value="1.0005181441401683" />
+      <entry key="S5" value="1.108340724007058" />
+      <entry key="S10" value="1.687973580589464" />
+      <entry key="S30" value="3.5180880432859163" />
+      <entry key="S60" value="4.540633406211432" />
+      <entry key="M2" value="5.46804563532425" />
+      <entry key="M5" value="9.510537904705178" />
+      <entry key="M10" value="16.607107173131485" />
+      <entry key="M15" value="22.08356566247303" />
+      <entry key="M30" value="33.15101943590149" />
+      <entry key="H1" value="44.164305717483344" />
+      <entry key="H2" value="52.60112413467232" />
+      <entry key="H4" value="61.73647040104066" />
+      <entry key="D1" value="341.0740283428519" />
+      <entry key="W1" value="847.4740031862942" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.1377524023830724E-212" />
+      <entry key="S10" value="1.357257419299458E-106" />
+      <entry key="S30" value="7.959727803063223E-36" />
+      <entry key="S60" value="4.229537115358756E-18" />
+      <entry key="M2" value="3.5355062724665633E-9" />
+      <entry key="M5" value="9.094199854713338E-4" />
+      <entry key="M10" value="0.05975873594240838" />
+      <entry key="M15" value="0.24212954008170087" />
+      <entry key="M30" value="0.9831013579586232" />
+      <entry key="H1" value="1.9825083247505473" />
+      <entry key="H2" value="2.817711294328334" />
+      <entry key="H4" value="3.506448643305157" />
+      <entry key="D1" value="16.31776528890237" />
+      <entry key="W1" value="36.91809643681021" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9012504626108302" />
+      <entry key="MS500" value="0.9794202975869303" />
+      <entry key="S2" value="0.9953308754560837" />
+      <entry key="S5" value="1.1060753759309168" />
+      <entry key="S10" value="1.6862978883170014" />
+      <entry key="S30" value="3.5168860347847204" />
+      <entry key="S60" value="4.539837595680453" />
+      <entry key="M2" value="5.4675510731259855" />
+      <entry key="M5" value="9.51100985775346" />
+      <entry key="M10" value="16.66623086852429" />
+      <entry key="M15" value="22.324785338574603" />
+      <entry key="M30" value="34.132807955816524" />
+      <entry key="H1" value="46.14559885943791" />
+      <entry key="H2" value="55.417992880569976" />
+      <entry key="H4" value="65.24230686793415" />
+      <entry key="D1" value="357.39060806145727" />
+      <entry key="W1" value="884.3917169715126" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="AISelfReview" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
@@ -75,66 +249,76 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Database Script.testing.sql.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.cleaning.executor": "Run",
-    "Python.q01_goals_per_game_efficiency.executor": "Run",
-    "Python.q01_league_standings_overview.executor": "Run",
-    "Python.q01_most_intense_matches.executor": "Run",
-    "Python.q01_top_players_by_goals.executor": "Run",
-    "Python.q02_clutch_player_impact.executor": "Run",
-    "Python.q02_dominant_teams_by_season.executor": "Run",
-    "Python.q02_home_away_diff.executor": "Run",
-    "Python.q03_best_offensive_teams.executor": "Run",
-    "Python.q03_club_performance_consistency.executor": "Run",
-    "Python.q03_valuable_players_by_performance.executor": "Run",
-    "Python.q04_competitve_balance_index.executor": "Run",
-    "Python.q04_impact_of_position.executor": "Run",
-    "Python.q04_top_players_reliance.executor": "Run",
-    "Python.q05_comeback_kings.executor": "Run",
-    "Python.q05_goal_timing_patterns.executor": "Run",
-    "Python.q05_player_consistency_index.executor": "Run",
-    "Python.q06_comeback_matches.executor": "Run",
-    "Python.q06_squad_depth_efficiency.executor": "Run",
-    "Python.q06_tight_player_impact.executor": "Run",
-    "Python.q06_toughest_league_season.executor": "Run",
-    "Python.q07_club_performance_improvement.executor": "Run",
-    "Python.q07_defensive_efficiency.executor": "Run",
-    "Python.q07_durability_index.executor": "Run",
-    "Python.q07_home_away_league_performance.executor": "Run",
-    "Python.q08_momentum_shift_analysis.executor": "Run",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "database.data.extractors.current.export.id": "Comma-separated (CSV)_id",
-    "git-widget-placeholder": "master",
-    "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "G:/Data Analysis Portfolio/sql-excel-portfolio/My Projects/football-analytics-platform",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Database Script.testing.sql.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.cleaning.executor&quot;: &quot;Run&quot;,
+    &quot;Python.club_insights (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.league_insights (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.league_insights.executor&quot;: &quot;Run&quot;,
+    &quot;Python.market_and_transfer_analysis.executor&quot;: &quot;Run&quot;,
+    &quot;Python.match_insights.executor&quot;: &quot;Run&quot;,
+    &quot;Python.player_insights.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q01_goals_per_game_efficiency.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q01_league_standings_overview.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q01_most_intense_matches.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q01_top_players_by_goals.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q02_clutch_player_impact.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q02_dominant_teams_by_season.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q02_home_away_diff.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q03_best_offensive_teams.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q03_club_performance_consistency.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q03_valuable_players_by_performance.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q04_competitve_balance_index.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q04_impact_of_position.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q04_top_players_reliance.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q05_comeback_kings.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q05_goal_timing_patterns.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q05_player_consistency_index.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q06_comeback_matches.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q06_squad_depth_efficiency.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q06_tight_player_impact.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q06_toughest_league_season.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q07_club_performance_improvement.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q07_defensive_efficiency.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q07_durability_index.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q07_home_away_league_performance.executor&quot;: &quot;Run&quot;,
+    &quot;Python.q08_momentum_shift_analysis.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;database.data.extractors.current.export.id&quot;: &quot;Comma-separated (CSV)_id&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;G:/Data Analysis Portfolio/sql-excel-portfolio/My Projects/football-analytics-platform&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;jupyter.settings.vcs&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "mysql",
-      "sqlite"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;,
+      &quot;sqlite&quot;
     ],
-    "RunConfigurationTargetLRU": [
-      "b634dec2-2d2e-4ca9-8ac0-d34d511d0520"
+    &quot;RunConfigurationTargetLRU&quot;: [
+      &quot;b634dec2-2d2e-4ca9-8ac0-d34d511d0520&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="G:\Data Analysis Portfolio\sql-excel-portfolio\My Projects\Football-analysis\scripts\python\market_and_transfers_analysis" />
@@ -143,10 +327,14 @@
       <recent name="G:\Data Analysis Portfolio\sql-excel-portfolio\My Projects\Football-analysis\scripts\python" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="G:\Data Analysis Portfolio\sql-excel-portfolio\My Projects\football-analytics-platform\src" />
+      <recent name="G:\Data Analysis Portfolio\sql-excel-portfolio\My Projects\football-analytics-platform\notebooks" />
+      <recent name="G:\Data Analysis Portfolio\sql-excel-portfolio\My Projects\football-analytics-platform" />
+      <recent name="G:\Data Analysis Portfolio\sql-excel-portfolio\My Projects\football-analytics-platform\scripts\sql" />
       <recent name="G:\Data Analysis Portfolio\sql-excel-portfolio\My Projects\Football-analysis\scripts\python\league_level_insights" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Python.market_and_transfer_analysis">
     <configuration name="testing.sql" type="DatabaseScript" editBeforeRun="true" nameIsGenerated="true">
       <script-file value="$PROJECT_DIR$/data/raw/testing.sql" />
       <script-mode>FILE</script-mode>
@@ -169,6 +357,126 @@
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
       <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="league_insights (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="football-analytics-platform" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/league_insights.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="league_insights" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="football-analytics-platform" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/league_level_insights" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="G:\Data Analysis Portfolio\sql-excel-portfolio\My Projects\football-analytics-platform\src\league_insights.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="market_and_transfer_analysis" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="football-analytics-platform" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/market_and_transfer_analysis.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="match_insights" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="football-analytics-platform" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/match_insights.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="player_insights" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="football-analytics-platform" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/player_insights.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -229,13 +537,15 @@
       <option name="docutils_open_in_browser" value="false" />
       <method v="2" />
     </configuration>
-  </component>
-  <component name="SharedIndexes">
-    <attachedChunks>
-      <set>
-        <option value="bundled-python-sdk-821f704e66d9-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.9437.214" />
-      </set>
-    </attachedChunks>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.market_and_transfer_analysis" />
+        <item itemvalue="Python.player_insights" />
+        <item itemvalue="Python.match_insights" />
+        <item itemvalue="Python.league_insights (1)" />
+        <item itemvalue="Python.league_insights" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
